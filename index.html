@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flappy Bird By Febry</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Floating Music Button -->
+<button id="musicBtn" title="Music">
+    🎵
+</button>
+
+<audio id="bgMusic" loop>
+    <source src="URL_MUSIC_MP3_ANDA" type="audio/mpeg">
+</audio>
+
+<!-- ========================= -->
+<!-- MAIN MENU -->
+<!-- ========================= -->
+
+<div id="menu">
+
+    <h1>MANUK MANUKAN</h1>
+
+    <p class="subtitle">
+        Deluxe By FbryzXai
+    </p>
+
+    <div class="menuButtons">
+
+        <label class="difficultyLabel">Difficulty</label>
+
+<select id="difficulty">
+    <option value="easy">Easy</option>
+    <option value="normal" selected>Normal</option>
+    <option value="hard">Hard</option>
+</select>
+
+        <button id="playBtn">
+            ▶ PLAY
+        </button>
+
+        <button id="exitBtn">
+            ✖ EXIT
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- GAME -->
+<!-- ========================= -->
+
+<div id="game">
+
+    <canvas id="canvas"></canvas>
+
+    <div id="hud">
+
+        <div id="score">
+            Score : 0
+        </div>
+
+        <div id="bestScore">
+            Best : 0
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- GAME OVER -->
+<!-- ========================= -->
+
+<div id="gameOver">
+
+    <h2>GAME OVER</h2>
+
+   <table>
+
+<tr>
+<td>Score</td>
+<td id="finalScore">0</td>
+</tr>
+
+<tr>
+<td>Best</td>
+<td id="recordScore">0</td>
+</tr>
+
+<tr>
+<td>Difficulty</td>
+<td id="finalDifficulty">Normal</td>
+</tr>
+
+</table>
+
+    <div class="gameButtons">
+
+        <button id="restartBtn">
+
+            PLAY AGAIN
+
+        </button>
+
+        <button id="menuBtn">
+
+            MAIN MENU
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
